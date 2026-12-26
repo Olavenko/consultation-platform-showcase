@@ -94,7 +94,7 @@ go test -race -cover ./...
 ## Contact
 
 Mohamed Ali, Backend Developer (.NET and Go):
-[LinkedIn](https://www.linkedin.com/in/mohamed-ali-dotnet) · [GitHub](https://github.com/Olavenko)
+[LinkedIn](https://www.linkedin.com/in/mohamed-ali-backend-dev) · [GitHub](https://github.com/Olavenko)
 
 A walkthrough of the full source is available on request.
 
