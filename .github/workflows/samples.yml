@@ -1,0 +1,23 @@
+name: samples
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: samples
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: samples/go.mod
+          cache-dependency-path: samples/go.sum
+      - run: go vet ./...
+      - run: go test -race -cover ./...
